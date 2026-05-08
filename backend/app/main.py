@@ -41,6 +41,8 @@ async def startup_event():
     asyncio.create_task(event_bus.start_simulation())
     # 2. Start the heavy grid bootstrap task
     from app.services.snapshot import grid_snapshot
+import utils.transport
+import utils.session
     asyncio.create_task(grid_snapshot.full_bootstrap())
 
 @app.get("/")

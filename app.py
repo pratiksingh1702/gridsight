@@ -22,6 +22,8 @@ from simulation_engine import (
 )
 from styles import MAIN_CSS, metric_card, explanation_box
 
+import utils.transport
+import utils.session
 # Page Config
 st.set_page_config(page_title="GridSight | AI Grid Guardian", layout="wide", initial_sidebar_state="expanded")
 

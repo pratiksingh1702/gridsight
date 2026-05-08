@@ -23,7 +23,6 @@ wheels/
 venv/
 .venv/
 ENV/
-.env
 
 # React / Vite Frontend
 frontend/node_modules/
@@ -46,8 +45,12 @@ escalation_log.csv
 err.txt
 
 # IDEs & OS
-.vscode/
 .idea/
 .DS_Store
 Thumbs.db
 
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
+node_modules
